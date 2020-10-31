@@ -4,11 +4,11 @@ Our software provides two different types of methods to create configurations th
 ## YamlConfig
 - https://github.com/PocketNET/PocketNET/blob/main/PocketNET/Core/Config/YamlConfig.cs
 
-``
+```
 YamlConfig config = new YamlConfig("/home/PocketNET/server/plugin_data/myplugin/config.yml"); //Create a new YamlConfig object and set the path
 
 config.Set("hello", "world"); //config.Set(K, V);
 config.Save(); //Save the configuration in the established file
 
 Console.WriteLine(config.GetString("hello")); //Returns the value in string type
-``
+```
