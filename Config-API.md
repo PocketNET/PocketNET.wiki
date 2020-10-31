@@ -4,7 +4,7 @@ Our software provides two different types of methods to create configurations th
 ## YamlConfig
 - https://github.com/PocketNET/PocketNET/blob/main/PocketNET/Core/Config/YamlConfig.cs
 
-```
+```csharp
 YamlConfig config = new YamlConfig("/home/PocketNET/server/plugin_data/myplugin/config.yml"); //Create a new YamlConfig object and set the path
 
 config.Set("hello", "world"); //config.Set(K, V);
