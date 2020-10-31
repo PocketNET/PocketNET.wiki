@@ -10,5 +10,4 @@ config.Set("hello", "world"); //config.Set(K, V);
 config.Save(); //Save the configuration in the established file
 
 Console.WriteLine(config.GetString("hello")); //Returns the value in string type
-
 `
