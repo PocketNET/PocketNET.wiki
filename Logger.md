@@ -12,6 +12,20 @@ try
 }
 catch (Exception e)
 {
-   Logger.Error(e);
+   Logger.Error(e.Message);
 }
+```
+
+## Warning
+Normally it is used to launch warnings to the console but it has no effect on the execution of the code.
+
+```csharp
+Logger.Warning("Custom Message");
+```
+
+## Info
+Used for all common messages
+
+```csharp
+Logger.Info("Plugin Enabled!");
 ```
